@@ -1,0 +1,23 @@
+<resources>
+  <string name="enable">Activer le service d’accessibilité</string>
+  <string name="add">Ajouter un point</string>
+  <string name="grid">100 points</string>
+  <string name="all">Tout cocher</string>
+  <string name="none">Tout décocher</string>
+  <string name="save">Enregistrer</string>
+  <string name="load">Charger</string>
+  <string name="preview">Afficher / masquer les points</string>
+  <string name="reps">Répétitions</string>
+  <string name="delay">Délai (ms)</string>
+  <string name="apply">Appliquer</string>
+  <string name="note">Jusqu’à 10 touches simultanées par geste. Au-delà, des lots successifs. Volume bas = arrêt d’urgence.</string>
+  <string name="status">Cycle %1$d/%2$s | actifs %3$d | ok %4$d | annulés %5$d | %6$d ms</string>
+  <string name="circle">Cercle</string>
+  <string name="line">Ligne</string>
+  <string name="hold">Appui (ms)</string>
+  <string name="wait">Attente avant départ (s)</string>
+  <string name="mins">Arrêt après (min)</string>
+  <string name="last">Dernier essai</string>
+  <string name="agree">J’accepte</string>
+  <string name="disc">Cette application utilise le service d’accessibilité d’Android uniquement pour effectuer les touches que vous configurez à l’écran. Elle ne lit pas le contenu de l’écran et ne collecte ni n’envoie aucune donnée personnelle.</string>
+</resources>

@@ -1,0 +1,23 @@
+<resources>
+  <string name="enable">Enable accessibility service</string>
+  <string name="add">Add point</string>
+  <string name="grid">100 points</string>
+  <string name="all">Select all</string>
+  <string name="none">Deselect all</string>
+  <string name="save">Save</string>
+  <string name="load">Load</string>
+  <string name="preview">Show / hide points</string>
+  <string name="reps">Repetitions</string>
+  <string name="delay">Delay (ms)</string>
+  <string name="apply">Apply</string>
+  <string name="note">Up to 10 simultaneous touches per gesture. More than 10 run in consecutive batches. Volume down = emergency stop.</string>
+  <string name="status">Cycle %1$d/%2$s | active %3$d | ok %4$d | cancelled %5$d | %6$d ms</string>
+  <string name="circle">Circle</string>
+  <string name="line">Line</string>
+  <string name="hold">Hold (ms)</string>
+  <string name="wait">Wait before start (s)</string>
+  <string name="mins">Stop after (min)</string>
+  <string name="last">Last run</string>
+  <string name="agree">I agree</string>
+  <string name="disc">This app uses Android’s Accessibility Service only to perform the touches you configure on screen. It does not read screen content and does not collect or send any personal data.</string>
+</resources>

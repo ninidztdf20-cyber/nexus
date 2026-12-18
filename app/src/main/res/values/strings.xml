@@ -1,0 +1,23 @@
+<resources>
+  <string name="enable">تفعيل خدمة إمكانية الوصول</string>
+  <string name="add">إضافة نقطة</string>
+  <string name="grid">100 نقطة</string>
+  <string name="all">تحديد الكل</string>
+  <string name="none">إلغاء الكل</string>
+  <string name="save">حفظ</string>
+  <string name="load">تحميل</string>
+  <string name="preview">إظهار / إخفاء النقاط</string>
+  <string name="reps">التكرارات</string>
+  <string name="delay">التأخير (ms)</string>
+  <string name="apply">تطبيق</string>
+  <string name="note">حتى 10 لمسات متزامنة لكل إيماءة. أكثر من 10 تنفذ على دفعات متتالية. خفض الصوت = إيقاف طارئ.</string>
+  <string name="status">دورة %1$d/%2$s | مفعلة %3$d | ناجحة %4$d | ملغاة %5$d | %6$d ms</string>
+  <string name="circle">دائرة</string>
+  <string name="line">خط</string>
+  <string name="hold">الضغط (ms)</string>
+  <string name="wait">انتظار قبل البدء (ث)</string>
+  <string name="mins">إيقاف بعد (دقائق)</string>
+  <string name="last">آخر تشغيل</string>
+  <string name="agree">أوافق</string>
+  <string name="disc">يستخدم هذا التطبيق خدمة إمكانية الوصول في أندرويد فقط لتنفيذ اللمسات التي تحددها أنت على الشاشة. لا يقرأ التطبيق محتوى الشاشة ولا يجمع أو يرسل أي بيانات شخصية.</string>
+</resources>
